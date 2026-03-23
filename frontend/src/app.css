@@ -1,0 +1,141 @@
+:root {
+  color-scheme: light;
+  font-family: "Space Grotesk", system-ui, sans-serif;
+  background: #f6f5f2;
+  color: #111;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.app {
+  min-height: 100vh;
+  padding: 24px;
+  background: radial-gradient(circle at 20% 10%, #e8f1ff 0%, #f6f5f2 45%, #f6f5f2 100%);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.warning {
+  border: 2px solid #d74b2a;
+  color: #d74b2a;
+  padding: 6px 10px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #e2e2e2;
+  padding: 16px;
+  border-radius: 10px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+}
+
+.grid {
+  margin-top: 16px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  flex: 1;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #c9c9c9;
+  font-size: 1rem;
+}
+
+button {
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: none;
+  background: #1f6feb;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button[disabled] {
+  background: #9fb7e8;
+  cursor: not-allowed;
+}
+
+.hint {
+  margin: 8px 0 0;
+  color: #555;
+  font-size: 0.9rem;
+}
+
+.log {
+  max-height: 260px;
+  overflow: auto;
+  border: 1px dashed #d3d3d3;
+  padding: 8px;
+  border-radius: 6px;
+  background: #fafafa;
+}
+
+.log-row {
+  padding: 6px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.log-row:last-child {
+  border-bottom: none;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th,
+.table td {
+  text-align: left;
+  padding: 8px 4px;
+  border-bottom: 1px solid #eee;
+}
+
+.muted {
+  color: #777;
+}
+
+.error {
+  margin-top: 12px;
+  color: #b40000;
+  font-weight: 600;
+}
+
+@media (max-width: 640px) {
+  .row {
+    flex-direction: column;
+  }
+
+  button {
+    width: 100%;
+  }
+}

@@ -1,0 +1,12 @@
+langchain
+crewai
+python-dotenv
+requests
+web3
+coinbase-agentkit
+cdp-sdk
+fastapi
+uvicorn
+pydantic
+pytest
+responses
